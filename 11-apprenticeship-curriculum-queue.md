@@ -1,0 +1,16 @@
+# Creative Editing Apprenticeship Queue (`NEXT` Protocol)
+
+> Every time the user sends **`NEXT`**, execute **1 focused, deep module** in order:
+> research real craft & primary references → save one clean playbook → update `progress.md` & `decisions.md` → reply warmly in Hinglish (no fluff, no fake timing claims).
+
+| # | Module | Status | File |
+| :-: | :--- | :---: | :--- |
+| 1 | **Audio Mixing Intuition** (EQ problem zones, compression, de-essing, room tone, mono reverb & perspective matching) | `DONE` | [12-audio-mixing-intuition-and-dialogue-polish.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/12-audio-mixing-intuition-and-dialogue-polish.md) |
+| 2 | **Documentary Story Architecture** (radio edit/paper edit, A-roll/B-roll weaving, character arcs, reveals, Ken Burns vs archival) | `DONE` | [19-module2-documentary-story-architecture.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/19-module2-documentary-story-architecture.md) |
+| 3 | **Cinematography & Lighting Knowledge for Editors** (focal lengths, 180-degree/eyeline, color temp, soft vs hard light, shot selection) | `DONE` | [20-module3-cinematography-and-lighting-for-editors.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/20-module3-cinematography-and-lighting-for-editors.md) |
+| 4 | **Music Editing & Scoring Craft** (bars/phrases, stemming, cutting tracks seamlessly, building swells, stingers, silence placement) | `DONE` | [21-module4-music-editing-and-scoring-craft.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/21-module4-music-editing-and-scoring-craft.md) |
+| 5 | **Advanced Color Science & Look Development** (CST, ACES/AgX, printer lights, split toning, halation/grain, matching mixed cameras) | `DONE` | [22-module5-advanced-color-science-and-look-dev.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/22-module5-advanced-color-science-and-look-dev.md) |
+| 6 | **Comedy, Satire & Indian Meme Culture Nuance** (setup-tag-callback, deadpan vs chaotic, avoiding cringe/overuse, copyright awareness) | `DONE` | [23-module6-comedy-and-indian-meme-nuance.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/23-module6-comedy-and-indian-meme-nuance.md) |
+| 7 | **Graphic Design & Thumbnail Psychology** (3-element rule, contrast, curiosity gap, gaze direction, title-thumbnail synergy) | `DONE` | [24-module7-thumbnail-and-design-psychology.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/24-module7-thumbnail-and-design-psychology.md) |
+| 8 | **Mind Mapping, Creative Direction & Client Revisions** (Excalidraw/Markmap boards, handling vague client feedback, version hygiene) | `DONE` | [25-module8-creative-direction-and-client-revisions.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/25-module8-creative-direction-and-client-revisions.md) |
+| 9 | **Workflow Automation & Agent-Assisted Pipelines** (OpenTimelineIO, auto-editor, PySceneDetect, WhisperX, Remotion/Motion Canvas architecture) | `DONE` | [26-module9-agent-assisted-post-production.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/26-module9-agent-assisted-post-production.md) |

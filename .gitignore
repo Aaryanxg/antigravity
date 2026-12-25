@@ -1,0 +1,16 @@
+# Secrets & environment
+.env
+.env.*
+*.key
+*.pem
+
+# Heavy raw archives / inbox drops (do not push 2.74 GB zips)
+inbox/
+
+# Temp / OS / Python caches
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.tmp
+*.f32.wav
