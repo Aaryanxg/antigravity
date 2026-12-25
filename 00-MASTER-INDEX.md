@@ -1,6 +1,6 @@
 # Creative Editing & Technical Post-Production — Master Index
 
-> Single navigation hub for the entire verified library: **15/15 deep craft modules**, **3 rounds of live-verified autonomous hunts (38 active GitHub repos)**, **20-video YouTube deep study**, **4 tested local Python scripts**, and **13 installed global editing/filmmaking skills**.
+> Single navigation hub for the entire verified library: **15/15 deep craft modules**, **74 live-verified active GitHub repos**, **64+ YouTube videos studied**, **6 tested local Python scripts**, **24 studio `.wav` SFX**, and **13 installed global editing/filmmaking skills**.
 
 ---
 
@@ -89,3 +89,4 @@
 - **CodeWithHarry Extracted Gold + 24 Studio SFX Vault** (`README_FOR_AI_EDITOR.md` anti-bloat rules, `timeline_edit_prompt.txt` continuous world, `d01–d09` tokens, 24 real `.wav` SFX in `sfx-pack/`): [40-cwh-assets-extracted-gold-and-sfx-vault.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/40-cwh-assets-extracted-gold-and-sfx-vault.md)
 - **10 New YouTube Videos Master Study + 15 Live-Verified Repos** (`Open Jutsu`, `Handy`, `Nod`, **`ZONOS3-Mini` 43 langs / 2.4 GB / MIT**, `Open-Generative-AI`, `Paint a Plate`, `TRELLIS-Studio`, `RGBMocap`, `H3 Character Sheet`, `agents.md`/`spec.md` self-check): [41-10-new-youtube-videos-master-study.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/41-10-new-youtube-videos-master-study.md)
 - **Ready-to-Paste Free Kaggle `2× T4` Notebook Guide** (`MuseTalk 1.5`, `LatentSync 1.5/1.6`, `FramePack`, `ZONOS3-Mini` — zero laptop load!): [free_32gb_musetalk_framepack.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/kaggle/free_32gb_musetalk_framepack.md)
+- **44-Video Mega Study + 8 New Verified Repos (Total: 74) + Hindi/Hinglish TTS Pronunciation QA** (`VoiceStudio` 135k★, `GTAI-1/flow-mcp`, `mattpocock/skills` `grill-me`, `ytb-edit-kit`, `agy-byom`, `freellmapi`, `DESIGN.md` & quota-saving workflow, fixing `"ख़त्म"` → `"खतम"` + `faster-whisper` round-trip check): [42-44-videos-mega-study-and-tts-qa.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/42-44-videos-mega-study-and-tts-qa.md)
