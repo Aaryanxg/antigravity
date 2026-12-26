@@ -1,6 +1,6 @@
 # Creative Editing & Technical Post-Production — Master Index
 
-> Single navigation hub for the entire verified library: **15/15 deep craft modules**, **74 live-verified active GitHub repos**, **64+ YouTube videos studied**, **6 tested local Python scripts**, **24 studio `.wav` SFX**, and **13 installed global editing/filmmaking skills**.
+> Single navigation hub for the entire verified library: **15/15 deep craft modules**, **75 live-verified active GitHub repos**, **64+ YouTube videos studied**, **6 tested local Python scripts**, **24 studio `.wav` SFX**, and **13 installed global editing/filmmaking skills**.
 
 ---
 
@@ -90,3 +90,4 @@
 - **10 New YouTube Videos Master Study + 15 Live-Verified Repos** (`Open Jutsu`, `Handy`, `Nod`, **`ZONOS3-Mini` 43 langs / 2.4 GB / MIT**, `Open-Generative-AI`, `Paint a Plate`, `TRELLIS-Studio`, `RGBMocap`, `H3 Character Sheet`, `agents.md`/`spec.md` self-check): [41-10-new-youtube-videos-master-study.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/41-10-new-youtube-videos-master-study.md)
 - **Ready-to-Paste Free Kaggle `2× T4` Notebook Guide** (`MuseTalk 1.5`, `LatentSync 1.5/1.6`, `FramePack`, `ZONOS3-Mini` — zero laptop load!): [free_32gb_musetalk_framepack.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/kaggle/free_32gb_musetalk_framepack.md)
 - **44-Video Mega Study + 8 New Verified Repos (Total: 74) + Hindi/Hinglish TTS Pronunciation QA** (`VoiceStudio` 135k★, `GTAI-1/flow-mcp`, `mattpocock/skills` `grill-me`, `ytb-edit-kit`, `agy-byom`, `freellmapi`, `DESIGN.md` & quota-saving workflow, fixing `"ख़त्म"` → `"खतम"` + `faster-whisper` round-trip check): [42-44-videos-mega-study-and-tts-qa.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/42-44-videos-mega-study-and-tts-qa.md)
+- **Deep Extraction Pass — `Leonxlnx/earshot` (Repo #75!), 8 Full Repo READMEs, 3 Google Docs & License Catches** (`earshot` 922 CPU SFX + listening ears, `VoiceStudio` CC-BY-NC commercial license catch + 38+ engines, `flow-mcp` 50 free credits/day + 0-credit parallel images, `copy-style`/`make-short`/`hook-machine` skills, `STUDIO-STATE.md` & `choices.html` workflow, 99 outbound URLs): [43-deep-extraction-earshot-gdocs-and-repo-gold.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/43-deep-extraction-earshot-gdocs-and-repo-gold.md)
