@@ -20,12 +20,13 @@
 
 ---
 
-## Cell 2A — `FramePack` (Best Free Image-to-Video, `6 GB` Min VRAM!)
+## Cell 2A — `FramePack` (Verified Working on Colab Python 3.13!)
 *Official GitHub ONLY — never use unofficial `.co`/`.ai`/`.pro` clones!*
+*Pins fixed after real live test (`av>=14.0.0` avoids Python 3.13 build fail, `diffusers==0.33.1` fixes `LayerNorm` import, `gradio==5.23.3` fixes `show_share_button` error).*
 ```bash
 !git clone --depth 1 https://github.com/lllyasviel/FramePack.git /content/FramePack
 %cd /content/FramePack
-!pip install -q -r requirements.txt
+!pip install -q "av>=14.0.0" "diffusers==0.33.1" "transformers==4.46.2" "accelerate>=1.6.0" "einops" "gradio==5.23.3" "pillow" "scipy" "torchsde" "sentencepiece" "opencv-contrib-python" "safetensors" "protobuf" "requests"
 !python demo_gradio.py --share
 ```
 - Click the **`https://xxxxx.gradio.live`** link printed below → upload your hero image → generate `2–5s` clips at `480p` → **download immediately** before closing tab!
