@@ -1,6 +1,6 @@
 # Creative Editing & Technical Post-Production — Master Index
 
-> Single navigation hub for the entire verified library: **15/15 deep craft modules**, **75 live-verified active GitHub repos**, **64+ YouTube videos studied**, **6 tested local Python scripts**, **24 studio `.wav` SFX**, and **13 installed global editing/filmmaking skills**.
+> Single navigation hub for the entire verified library: **15/15 deep craft modules**, **75 live-verified active GitHub repos**, **64+ YouTube videos studied**, **7 tested local Python scripts**, **24 studio `.wav` SFX**, and **13 installed global editing/filmmaking skills**.
 
 ---
 
@@ -14,6 +14,7 @@
 | [otio_roughcut_builder.py](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/scripts/otio_roughcut_builder.py) | `PySceneDetect` + `ffprobe` → `.otio` timeline JSON (Resolve-ready V1+A1 rough cut) | `VERIFIED` (3/3 scenes, `4.5s`) |
 | [whisper_word_to_ass.py](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/scripts/whisper_word_to_ass.py) | `faster-whisper` / JSON word timestamps → 9:16 safe-zone active-word karaoke `.ass` | `VERIFIED` (7 events, `1080×1920`, `50,571 B`) |
 | [auto_edit_pipeline.py](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/scripts/auto_edit_pipeline.py) | **Unified HITL runner:** `.otio` rough cut + `scope.png` + LUFS QC + optional `--transcribe` `.ass` + `pipeline_report.json` | `VERIFIED` (3 scenes, `4.5s`, `-21.75 LUFS`) |
+| [hindi_tts_qa.py](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/scripts/hindi_tts_qa.py) | **Hindi/Hinglish TTS Pronunciation QA:** `caption_text` → phonetic `tts_text` (`ख़त्म`→`खतम`, `AI`→`ए आई`, rate `+10%`) + `faster-whisper` round-trip check | `VERIFIED` (`41,040 B`, `6.84s`, heard `"khatam"`) |
 
 ---
 
@@ -91,3 +92,4 @@
 - **Ready-to-Paste Free Kaggle `2× T4` Notebook Guide** (`MuseTalk 1.5`, `LatentSync 1.5/1.6`, `FramePack`, `ZONOS3-Mini` — zero laptop load!): [free_32gb_musetalk_framepack.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/kaggle/free_32gb_musetalk_framepack.md)
 - **44-Video Mega Study + 8 New Verified Repos (Total: 74) + Hindi/Hinglish TTS Pronunciation QA** (`VoiceStudio` 135k★, `GTAI-1/flow-mcp`, `mattpocock/skills` `grill-me`, `ytb-edit-kit`, `agy-byom`, `freellmapi`, `DESIGN.md` & quota-saving workflow, fixing `"ख़त्म"` → `"खतम"` + `faster-whisper` round-trip check): [42-44-videos-mega-study-and-tts-qa.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/42-44-videos-mega-study-and-tts-qa.md)
 - **Deep Extraction Pass — `Leonxlnx/earshot` (Repo #75!), 8 Full Repo READMEs, 3 Google Docs & License Catches** (`earshot` 922 CPU SFX + listening ears, `VoiceStudio` CC-BY-NC commercial license catch + 38+ engines, `flow-mcp` 50 free credits/day + 0-credit parallel images, `copy-style`/`make-short`/`hook-machine` skills, `STUDIO-STATE.md` & `choices.html` workflow, 99 outbound URLs): [43-deep-extraction-earshot-gdocs-and-repo-gold.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/43-deep-extraction-earshot-gdocs-and-repo-gold.md)
+- **Browser-Rescued Deep Study — 2 Google Drives + 5 Key HTTP-429 Videos (`v25, v27, v35, v38, v39` → `20/42` Full Transcripts!)** (Dan Buica spoken `"Editor, zoom in"` cues + auto-blur + Epidemic MCP, Damian free-plan ~50% quota benchmark, Mo.D Canva research doc, Vaibhav **`CosyVoice 3` green Commercial OK badge**, Nafay `C:` drive + external mic + `$500`→`"500 dollars"` gotchas): [44-browser-rescued-5-videos-and-drives.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/44-browser-rescued-5-videos-and-drives.md)
