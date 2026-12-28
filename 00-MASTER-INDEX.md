@@ -1,6 +1,6 @@
 # Creative Editing & Technical Post-Production — Master Index
 
-> Single navigation hub for the entire verified library: **15/15 deep craft modules**, **86 live-verified active GitHub repos**, **64+ YouTube videos + 32/32 Instagram Reels/Posts studied**, **7 tested local Python scripts**, **24 studio `.wav` SFX**, and **13 installed global editing/filmmaking skills**.
+> Single navigation hub for the entire verified library: **15/15 deep craft modules**, **95 live-verified active GitHub repos**, **64+ YouTube videos + 32/32 Instagram Reels/Posts studied**, **7 tested local Python scripts**, **24 studio `.wav` SFX**, and **13 installed global editing/filmmaking skills**.
 
 ---
 
@@ -104,3 +104,4 @@
   - Batch 3 (`13–18`): [51-instagram-batch3-study.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/51-instagram-batch3-study.md)
   - Batch 4 (`19–25`): [52-instagram-batch4-study.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/52-instagram-batch4-study.md)
   - Final Batch 5 (`26–32`) + **Master Synthesis & Gated-Resource Checklist**: [53-instagram-batch5-final-and-master-synthesis.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/53-instagram-batch5-final-and-master-synthesis.md)
+  - **DM Unlocked Gold (`19-page` Hindi lyrical film PDF + `9` new `Vibha-Ramprakash/*` repos → Total: `95`!):** [54-instagram-dm-unlocked-gold.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/54-instagram-dm-unlocked-gold.md)
