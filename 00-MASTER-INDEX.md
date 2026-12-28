@@ -1,6 +1,6 @@
 # Creative Editing & Technical Post-Production — Master Index
 
-> Single navigation hub for the entire verified library: **15/15 deep craft modules**, **75 live-verified active GitHub repos**, **64+ YouTube videos studied**, **7 tested local Python scripts**, **24 studio `.wav` SFX**, and **13 installed global editing/filmmaking skills**.
+> Single navigation hub for the entire verified library: **15/15 deep craft modules**, **86 live-verified active GitHub repos**, **64+ YouTube videos + 32/32 Instagram Reels/Posts studied**, **7 tested local Python scripts**, **24 studio `.wav` SFX**, and **13 installed global editing/filmmaking skills**.
 
 ---
 
@@ -98,3 +98,9 @@
 - **Browser-Rescued Batch 3 — Google Flow 7-Credit Math, YouTube Create, VideoGrid & FreeLLMAPI (`v01, v05, v08, v12, v17, v23` → `32/42` Full Transcripts!)** (`flowmusic.app` unlimited free MP3/WAV, YT Create 3-photo/900-char anti-spoiler tricks, `VideoGrid` 20/day Grok 1.5, honest `Kie`/`Miggo` caps, `FreeLLMAPI` + `agy-byom` pool): [46-browser-rescued-batch3.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/46-browser-rescued-batch3.md)
 - **Browser-Rescued Batch 4 — BytePlus Seedance 2M/Model, `xKiro` Reality Check & Self-Audit Prompt (`v02, v11, v21, v22, v26` → `37/42` Full Transcripts!)** (`Seedance 1.5 Pro` 1080p/12s + Draft mode, self-audit skill-file check prompt, honest free-tier short-form quota): [47-browser-rescued-batch4.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/47-browser-rescued-batch4.md)
 - **Browser-Rescued Final Batch 5 — `42/42` (`100%!`) Full Transcripts Complete (`v29, v31, v32, v34, v43`)** (PRISH `7.5` vs `9/10`, `48 kHz` `1,600`-sample/frame `10 ms`-fade pipeline spec, 3 quota-stretching rules, `Cartesia AI` Hindi TTS caution): [48-browser-rescued-batch5-final.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/48-browser-rescued-batch5-final.md)
+- **Instagram 32/32 (`100%!`) Deep Craft Study + 11 New Live-Verified Repos (Total: `86`!):**
+  - Batch 1 (`1–6`): [49-instagram-batch1-study.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/49-instagram-batch1-study.md)
+  - Batch 2 (`7–12`): [50-instagram-batch2-study.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/50-instagram-batch2-study.md)
+  - Batch 3 (`13–18`): [51-instagram-batch3-study.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/51-instagram-batch3-study.md)
+  - Batch 4 (`19–25`): [52-instagram-batch4-study.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/52-instagram-batch4-study.md)
+  - Final Batch 5 (`26–32`) + **Master Synthesis & Gated-Resource Checklist**: [53-instagram-batch5-final-and-master-synthesis.md](file:///c:/Users/aditt/Downloads/Antigravity%20universal/docs/creative-training/53-instagram-batch5-final-and-master-synthesis.md)
