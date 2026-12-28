@@ -1,6 +1,6 @@
 # Creative Editing & Technical Post-Production — Master Index
 
-> Single navigation hub for the entire verified library: **15/15 deep craft modules**, **95 live-verified active GitHub repos**, **64+ YouTube videos + 32/32 Instagram Reels/Posts studied**, **7 tested local Python scripts**, **24 studio `.wav` SFX**, and **13 installed global editing/filmmaking skills**.
+> Single navigation hub for the entire verified library: **15/15 deep craft modules**, **101 live-verified active GitHub repos**, **64+ YouTube videos + 32/32 Instagram Reels/Posts studied**, **7 tested local Python scripts**, **24 studio `.wav` SFX**, and **13 installed global editing/filmmaking skills**.
 
 ---
 

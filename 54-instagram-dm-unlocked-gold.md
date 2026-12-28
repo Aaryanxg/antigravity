@@ -73,3 +73,20 @@
 | [`Vibha-Ramprakash/food-reel-edit-guide`](https://github.com/Vibha-Ramprakash/food-reel-edit-guide) | 0★ | 2026-12-04 | Food reel edit guide |
 | [`Vibha-Ramprakash/handmade-ai-edit-guide`](https://github.com/Vibha-Ramprakash/handmade-ai-edit-guide) | 0★ | 2026-12-02 | Handmade AI edit guide |
 | [`Vibha-Ramprakash/stage-swap-edit-guide`](https://github.com/Vibha-Ramprakash/stage-swap-edit-guide) | 0★ | 2026-12-04 | Stage swap guide |
+
+---
+
+## 4. Unlocked `sansser.com/link/motion` — 6 More Live-Verified Repos (**MILESTONE: `101` Active Repos!!**)
+
+*(Unlocked cleanly with user's email; newsletter box left unchecked. Plus `ManimCommunity/manim`, already in Round 2!)*
+
+| Repo | Live Stars | License | Last Push | Exact Install / Starter Command |
+| :--- | :---: | :---: | :---: | :--- |
+| [`ahujasid/mcp-for-blender`](https://github.com/ahujasid/mcp-for-blender) | **42,156★** | GPL-3.0 | 2026-12-21 | `uvx mcp-for-blender setup` |
+| [`lemomo-ai/lemo-opuscar`](https://github.com/lemomo-ai/lemo-opuscar) | **34,124★** | *(check)* | 2026-11-26 | `claude plugin marketplace add lemomo-ai/lemo-opuscar` *(99 film styles!)* |
+| [`Vincentwei1021/video-shotcraft`](https://github.com/Vincentwei1021/video-shotcraft) | **29,605★** | Apache-2.0 | 2026-12-24 | `npx skills add Vincentwei1021/video-shotcraft` *(named motion gallery!)* |
+| [`patch-gg/pixelfx`](https://github.com/patch-gg/pixelfx) | **14,417★** | MIT | 2026-11-13 | `/plugin marketplace add patch-gg/pixelfx` *(244 pixel art effects!)* |
+| [`librosa/librosa`](https://github.com/librosa/librosa) | **10,601★** | ISC | 2026-12-22 | Beat-sync cuts onto exact audio transients |
+| [`pmndrs/react-three-rapier`](https://github.com/pmndrs/react-three-rapier) | **2,555★** | MIT | 2026-10-12 | `npm install @react-three/rapier @react-three/fiber three` *(3D physics!)* |
+
+*(Note: `tech_hacks.ai` re-checked — still no bot reply yet.)*
